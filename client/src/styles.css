@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html, body, #root { height: 100%; }
+body { @apply bg-base-900 text-gray-100 antialiased; }
+
+/* App shell */
+.app-shell { @apply grid md:grid-cols-[240px_1fr] min-h-screen; }
+.sidebar { @apply hidden md:flex flex-col bg-base-800/80 backdrop-blur border-r border-white/10; }
+.topbar { @apply sticky top-0 z-20 bg-base-800/60 backdrop-blur border-b border-white/10; }
+
+/* Cards and buttons */
+.card { @apply bg-white/5 backdrop-blur border border-white/10 rounded-xl shadow-glass; }
+.btn { @apply inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-primary/80 hover:bg-primary transition shadow-glow; }
+.btn-ghost { @apply px-3 py-2 rounded-lg hover:bg-white/5 transition; }
+
+/* Inputs */
+.input { @apply w-full px-3 py-2 rounded-lg bg-white/10 border border-white/10 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/60; }
+
+/* Headings */
+.h1 { @apply text-2xl font-semibold; }
+.h2 { @apply text-xl font-semibold; }
+
+/* Tabs */
+.tabs { @apply flex gap-2; }
+.tab { @apply btn-ghost; }
+.tab-active { @apply btn-ghost bg-primary/20 text-white; }
